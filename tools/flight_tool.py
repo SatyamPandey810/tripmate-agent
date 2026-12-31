@@ -377,8 +377,8 @@ def get_best_airport_for_country(country_code: str):
 
             if city:
                 score += 5
-
             candidates.append((score, iata))
+
 
     if not candidates:
         return None
